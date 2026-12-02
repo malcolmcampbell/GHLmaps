@@ -4,16 +4,15 @@ The GeoHealth Laboratory normally supports a small number of competitively award
 The projects are focused on topics in GeoHealth and usually are closely related to the needs of the health sector. 
 For more information on potential projects contact Professor Malcolm Campbell (Malcolm.Campbell at Canterbury.ac.nz) after reading the information on this page in full.
 
+**We are currently not accepting any applications for study**
+
 ## **UC Doctoral Scholarships.**
-
-Amount $32,650 per year and tuition fees at domestic rate (2026). Tenure 3 years. See the link on the UC website [UC doctoral announcement](https://www.canterbury.ac.nz/study/getting-started/scholarships/doctoral-scholarships).
-Students who intend to start their doctoral studies before the 1st July 2027, please apply in the next application round - applications open 20 August, and close 15 October (NZT Time Zone: 15 Oct 2026 11:59 PM).
-
-Students can make an application for the following Core Doctoral scholarships within one of two application rounds:
+~~Amount $32,650 per year and tuition fees at domestic rate (2026). Tenure 3 years. See the link on the UC website [UC doctoral announcement](https://www.canterbury.ac.nz/study/getting-started/scholarships/doctoral-scholarships).~~
+~~Students who intend to start their doctoral studies before the 1st July 2027, please apply in the next application round - applications open 20 August, and close 15 October (NZT Time Zone: 15 Oct 2026 11:59 PM).~~
+~~Students can make an application for the following Core Doctoral scholarships within one of two application rounds:~~
 
 ~~May - for students planning to start before end of 2026; opens 20 March, closes 15 May.~~
-  
-October - for students planning to start in 2027 before 1st July 2027; opens August 2026, closes 15 October 2026 (NZ time).
+~~October - for students planning to start in 2027 before 1st July 2027; opens August 2026, closes 15 October 2026 (NZ time).~~
 
 ## **Postgraduate study – further information.**
 
